@@ -1,1 +1,1 @@
-[Code Structure (Folder Structure)](https://github.com/landvilleng/landville-frontend/wiki/Code-Structure)
+[Code Structure](https://github.com/landvilleng/landville-frontend/wiki/Code-Structure)
